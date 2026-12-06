@@ -1,0 +1,15 @@
+node_modules
+dist
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+android/.gradle
+android/build
+android/app/build
+android/local.properties
+
+# 本地签名密钥与密码不入库
+*.keystore
+*.jks
+release.keystore
